@@ -1,0 +1,295 @@
+body {
+    font-family: "Epilogue";
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    padding: 42px 24px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+h1 {
+    font-size: 4.25rem;
+    font-weight: 600;
+    color: rgba(45, 45, 45, 1);
+    margin: 15px 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    color: rgba(45, 45, 45, 1);
+    line-height: 42px;
+}
+
+h4 {
+    margin: 10px 0px 0px 0px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 30px;
+    color: rgba(45, 45, 45, 1);
+}
+
+p {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 27px;
+    color: rgba(45, 45, 45, 1);
+}
+
+.btn {
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(45, 45, 45, 1);
+    padding: 24px 64px;
+}
+
+/*--header section--*/
+#navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+
+#navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+#navigation li a {
+    text-decoration: none;
+    color: rgba(45, 45, 45, 1);
+}
+
+/*---banner section---*/
+.hero {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content .btn {
+    margin-top: 20px;
+}
+.hero-image img{
+    width: 450px;
+}
+
+/*--logo section--*/
+.logo-image {
+    display: flex;
+    gap: 86px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*--skill section--*/
+.skill-cardbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+}
+
+.skill-card {
+    padding: 64px 20px;
+}
+
+/*--gallery section--*/
+.gallery-card {
+    width: 100%;
+    gap: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 410px;
+    gap: 24px;
+}
+
+.card img {
+    width: 100%;
+}
+
+/*--testimonial section--*/
+.testimonial-card {
+    max-width: 100%;
+    gap: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.client-card {
+    padding: 20px;
+    gap: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgba(243, 243, 243, 1);
+}
+
+.rate {
+    gap: 16px;
+}
+
+.star-rate img {
+    width: 20px;
+    height: 20px;
+}
+
+.star-rate,
+.rate {
+    display: flex;
+}
+
+.client img {
+    width: 50px;
+    height: 50px;
+}
+
+/*--footer section--*/
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 142px;
+}
+
+.footer-content {
+    max-width: 570px;
+}
+
+#contact h2 {
+    text-align: start;
+    margin: 0;
+}
+
+.footer-icon {
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.footer-form {
+    margin-top: 60px;
+}
+
+.footer-form input {
+    margin-bottom: 10px;
+    padding: 15px;
+    background-color: rgb(245, 243, 243);
+    border: none;
+    width: 95%;
+}
+
+form .btn {
+    margin-top: 10px;
+}
+
+/*--responsive--*/
+
+/*--medium device--*/
+@media screen and (max-width: 998px) {
+    .container {
+        justify-content: center;
+        align-items: center;
+        max-width: 95%;
+    }
+
+    .hero {
+        gap: 50px;
+    }
+
+    .gallery-card {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .testimonial-card {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-form {
+    margin-right: 20px;
+    }
+    
+}
+
+/*--mobile device--*/
+@media screen and (max-width: 767px) {
+    .container {
+        max-width: 92%;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .skill-cardbox {
+        flex-wrap: wrap;
+        gap: 1px;
+    }
+
+    .skill-card {
+        padding-top: 2px;
+    }
+
+    .gallery-card {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .testimonial-card {
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .client-card {
+        gap: 30px;
+    }
+
+    .logo-image {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .footer-content {
+        max-width: 100%;
+    }
+
+    .footer-icon {
+        align-items: center;
+        justify-content: center;
+    }
+
+    #contact h2 {
+        text-align: center;
+    }
+}
